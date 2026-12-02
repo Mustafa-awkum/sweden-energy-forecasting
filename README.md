@@ -1,2 +1,2 @@
 # sweden-energy-forecasting
-Forecasting Sweden's electricity demand using LSTM - SQL + Python + Azure
+Forecasting Stockholm electricity price using LSTM - Real Nord Pool Data (SE3) - SQL + Python + PyTorch
